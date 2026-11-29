@@ -1016,8 +1016,8 @@ sigs.k8s.io/structured-merge-diff/v6 v6.3.0 h1:jTijUJbW353oVOd9oTlifJqOGEkUw2jB/
 sigs.k8s.io/structured-merge-diff/v6 v6.3.0/go.mod h1:M3W8sfWvn2HhQDIbGWj3S099YozAsymCo/wrT5ohRUE=
 sigs.k8s.io/yaml v1.6.0 h1:G8fkbMSAFqgEFgh4b1wmtzDnioxFCUgTZhlbj5P9QYs=
 sigs.k8s.io/yaml v1.6.0/go.mod h1:796bPqUfzR/0jLAl6XjHl3Ck7MiyVv8dbTdyT3/pMf4=
-voyagermesh.dev/gateway-api v0.0.10 h1:jWl2G7JZMBjDhJFxHKTue/kLQTOsJGOVCVrfwXGBgl4=
-voyagermesh.dev/gateway-api v0.0.10/go.mod h1:780D+Y2/aHfG/G99zJwkluNHM0fAq2nMeBB0uNJ6PUs=
+voyagermesh.dev/gateway-api v0.0.11-0.20261129094200-e2e42b742d52 h1:NjKQo8I4copQZ5v6ISxWYHCcWuN35owP8Hl5mVCTckc=
+voyagermesh.dev/gateway-api v0.0.11-0.20261129094200-e2e42b742d52/go.mod h1:780D+Y2/aHfG/G99zJwkluNHM0fAq2nMeBB0uNJ6PUs=
 voyagermesh.dev/installer v0.0.0-20260126155429-994b493cefc6 h1:EP6+PZ0Sjf+aU5LQuMxX79qkP2PADx9U7FbnNgyYE5U=
 voyagermesh.dev/installer v0.0.0-20260126155429-994b493cefc6/go.mod h1:3LtOSsXKkBcxatgkw89UAugoybCFvLxLNqbeYQqG3Jw=
 x-helm.dev/apimachinery v0.0.18 h1:UHrC0PGjeSRSRECXRaVUl4fIIwwyQSnNFCCAevSI14w=

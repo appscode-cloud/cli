@@ -9,7 +9,6 @@ spec:
   group: gateway.voyagermesh.com
   names:
     categories:
-    - route
     - appscode
     kind: OracleRoute
     listKind: OracleRouteList

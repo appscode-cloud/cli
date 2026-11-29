@@ -2199,7 +2199,7 @@ sigs.k8s.io/structured-merge-diff/v6/value
 ## explicit; go 1.22
 sigs.k8s.io/yaml
 sigs.k8s.io/yaml/kyaml
-# voyagermesh.dev/gateway-api v0.0.10
+# voyagermesh.dev/gateway-api v0.0.11-0.20261129094200-e2e42b742d52
 ## explicit; go 1.24.0
 voyagermesh.dev/gateway-api/apis/gateway/v1alpha1
 voyagermesh.dev/gateway-api/config/crd/bases

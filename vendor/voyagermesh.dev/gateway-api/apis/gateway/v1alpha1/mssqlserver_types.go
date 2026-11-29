@@ -34,7 +34,7 @@ const (
 // +kubebuilder:resource:categories=gateway-api
 // +kubebuilder:subresource:status
 // +kubebuilder:storageversion
-// +kubebuilder:resource:path=mssqlserverroutes,singular=mssqlserverroute,shortName=msroute,categories={route,appscode}
+// +kubebuilder:resource:path=mssqlserverroutes,singular=mssqlserverroute,shortName=msroute,categories={appscode}
 // +kubebuilder:printcolumn:name="Age",type=date,JSONPath=`.metadata.creationTimestamp`
 
 // MSSQLServerRoute provides a way to route TCP requests. When combined with a Gateway

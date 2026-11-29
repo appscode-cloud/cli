@@ -34,7 +34,7 @@ const (
 // +kubebuilder:resource:categories=gateway-api
 // +kubebuilder:subresource:status
 // +kubebuilder:storageversion
-// +kubebuilder:resource:path=mysqlroutes,singular=mysqlroute,shortName=myroute,categories={route,appscode}
+// +kubebuilder:resource:path=mysqlroutes,singular=mysqlroute,shortName=myroute,categories={appscode}
 // +kubebuilder:printcolumn:name="Age",type=date,JSONPath=`.metadata.creationTimestamp`
 
 // MySQLRoute provides a way to route TCP requests. When combined with a Gateway

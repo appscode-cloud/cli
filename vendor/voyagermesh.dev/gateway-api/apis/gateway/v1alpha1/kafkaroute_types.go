@@ -34,7 +34,7 @@ const (
 // +kubebuilder:resource:categories=gateway-api
 // +kubebuilder:subresource:status
 // +kubebuilder:storageversion
-// +kubebuilder:resource:path=kafkaroutes,singular=kafkaroute,shortName=kfroute,categories={route,appscode}
+// +kubebuilder:resource:path=kafkaroutes,singular=kafkaroute,shortName=kfroute,categories={appscode}
 // +kubebuilder:printcolumn:name="Age",type=date,JSONPath=`.metadata.creationTimestamp`
 
 // KafkaRoute provides a way to route TCP requests. When combined with a Gateway
