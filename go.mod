@@ -37,7 +37,7 @@ require (
 	sigs.k8s.io/controller-runtime v0.22.4
 	sigs.k8s.io/gateway-api v1.4.1
 	sigs.k8s.io/yaml v1.6.0
-	voyagermesh.dev/gateway-api v0.0.10
+	voyagermesh.dev/gateway-api v0.0.11-0.20261129094200-e2e42b742d52
 )
 
 require (

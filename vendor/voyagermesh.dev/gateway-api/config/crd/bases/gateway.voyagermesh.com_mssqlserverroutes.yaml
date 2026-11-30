@@ -9,7 +9,6 @@ spec:
   group: gateway.voyagermesh.com
   names:
     categories:
-    - route
     - appscode
     kind: MSSQLServerRoute
     listKind: MSSQLServerRouteList

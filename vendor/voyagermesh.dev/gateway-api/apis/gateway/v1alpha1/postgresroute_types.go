@@ -34,7 +34,7 @@ const (
 // +kubebuilder:resource:categories=gateway-api
 // +kubebuilder:subresource:status
 // +kubebuilder:storageversion
-// +kubebuilder:resource:path=postgresroutes,singular=postgresroute,shortName=pgroute,categories={route,appscode}
+// +kubebuilder:resource:path=postgresroutes,singular=postgresroute,shortName=pgroute,categories={appscode}
 // +kubebuilder:printcolumn:name="Age",type=date,JSONPath=`.metadata.creationTimestamp`
 
 // PostgresRoute provides a way to route TCP requests. When combined with a Gateway
